@@ -7,7 +7,7 @@ Check if Two Strings are Anagrams: Given two strings, determine if they are anag
  meaning they contain the same characters in a different order. For example,
  "listen" and "silent" are anagrams.
  */
-public class code5 {
+public class anagrams {
     public static void main(String[] args) {
 
         String str1, str2;

@@ -4,7 +4,7 @@ import java.util.Scanner;
 Check if a String is Palindrome: Determine whether a given string is a palindrome,
 which means it reads the same forwards and backward. For example, "madam" is a palindrome.
  */
-public class code4 {
+public class palindromeString {
     public static void main(String[] args) {
 
         String str, reversed = "";

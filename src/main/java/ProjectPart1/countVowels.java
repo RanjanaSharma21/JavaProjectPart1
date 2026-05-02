@@ -1,9 +1,9 @@
 package ProjectPart1;
-import java.util.Scanner;
+
 /*
 Create a method to count how many vowels are present in a string “documentation”
  */
-public class code6 {
+public class countVowels {
     public static void main(String[] args) {
 
         String str = "documentation";

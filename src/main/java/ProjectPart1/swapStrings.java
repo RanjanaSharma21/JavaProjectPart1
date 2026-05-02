@@ -4,7 +4,7 @@ import java.util.Scanner;
 /*
 Write a program to swap 2 String without a temporary variable?
  */
-public class code1 {
+public class swapStrings {
     static void main() {
 
         int x = 2;

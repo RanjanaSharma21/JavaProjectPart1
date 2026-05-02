@@ -2,7 +2,7 @@ package ProjectPart1;
 import java.util.Scanner;;
 // Find out how many alpha characters are present in a string?
 
-public class code2 {
+public class findAlphaChar {
     static void main() {
 
         Scanner sc = new Scanner(System.in);
